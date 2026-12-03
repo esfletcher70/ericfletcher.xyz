@@ -28,6 +28,16 @@ export default function Hero() {
             animate={{ y: 0 }}
             transition={{ duration: 0.6 }}
           >
+            <div className="flex justify-center mb-8">
+              <div className="relative">
+                <div className="absolute inset-0 rounded-full bg-blue-200 blur-xl opacity-40" />
+                <img
+                  src="/eric-headshot.png"
+                  alt="Eric Fletcher, Senior Product Manager"
+                  className="relative w-40 h-40 sm:w-48 sm:h-48 rounded-full object-cover border-4 border-white shadow-xl"
+                />
+              </div>
+            </div>
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-gray-900 mb-6">
               Senior Product Manager
               <span className="block text-blue-700 mt-2">Fractional & Contract PM</span>
