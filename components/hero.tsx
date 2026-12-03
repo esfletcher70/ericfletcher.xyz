@@ -63,9 +63,18 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
-            className="flex flex-wrap justify-center gap-3 mb-8 text-sm sm:text-base"
+            className="flex flex-wrap justify-center gap-3 mb-4 text-sm sm:text-base"
           >
-            {['SaaS', 'Consumer Tech', 'EV / Tech Hardware', 'Social-Impact Tech'].map((tag) => (
+            {['Healthcare', 'Enterprise SaaS'].map((tag) => (
+              <span
+                key={tag}
+                className="bg-blue-700 text-white border border-blue-700 rounded-full px-4 py-1.5 font-medium"
+              >
+                {tag}
+              </span>
+            ))}
+            <span className="text-gray-500 flex items-center px-2">·</span>
+            {['Consumer Tech', 'EV / Tech Hardware', 'Social-Impact Tech'].map((tag) => (
               <span
                 key={tag}
                 className="bg-blue-50 text-blue-700 border border-blue-200 rounded-full px-4 py-1.5 font-medium"
@@ -74,6 +83,14 @@ export default function Hero() {
               </span>
             ))}
           </motion.div>
+          <motion.p
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.6, delay: 0.35 }}
+            className="text-sm text-gray-500 mb-8"
+          >
+            Also experienced in consumer tech, EV / tech hardware, and social-impact tech.
+          </motion.p>
 
           <motion.div
             initial={{ opacity: 0, y: 20 }}

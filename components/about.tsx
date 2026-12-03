@@ -52,6 +52,11 @@ export default function About() {
               Scrum, Agile, and SAFe are how I work — not the headline. They&apos;re the toolkit
               I use to keep teams focused and moving, whatever the org needs.
             </p>
+            <p className="mt-6 text-sm text-gray-500 italic">
+              Not a fit if you need a full-time hire, agency-style delivery, or someone to
+              run the ceremonies for you. I&apos;m here for senior product leadership that
+              ships outcomes.
+            </p>
           </motion.div>
 
           <motion.div
