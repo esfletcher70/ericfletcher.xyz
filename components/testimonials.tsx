@@ -8,7 +8,7 @@ const testimonials = [
   {
     name: 'Senior Product Manager',
     company: 'Kaiser Permanente',
-    role: 'Collaboration Partner',
+    role: 'Collaboration Partner — Azure Cloud Platform Launch',
     content:
       'Eric aligned multiple teams around a single roadmap and kept planning focused on outcomes, not ceremony. That clarity is a big reason our Azure platform launch shipped on time.',
     rating: 5,
@@ -16,7 +16,7 @@ const testimonials = [
   {
     name: 'Development Team Lead',
     company: 'Centene Corporation',
-    role: 'Team Member',
+    role: 'Team Member — Backlog & Delivery',
     content:
       'Eric is sharp about what to build and why. He cut through noise in our backlog and made our delivery far more predictable.',
     rating: 5,
@@ -24,7 +24,7 @@ const testimonials = [
   {
     name: 'Executive Sponsor',
     company: 'Business Wire',
-    role: 'Stakeholder',
+    role: 'Stakeholder — Business Wire Connect',
     content:
       'Eric\'s product ownership on Business Wire Connect delivered measurable results — a 67% cut in support tickets. He translates business needs into shipped solutions better than anyone we\'ve worked with.',
     rating: 5,
