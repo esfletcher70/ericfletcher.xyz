@@ -1,6 +1,7 @@
 import Hero from '@/components/hero'
 import About from '@/components/about'
 import Services from '@/components/services'
+import HowWeWork from '@/components/how-we-work'
 import Portfolio from '@/components/portfolio'
 import Skills from '@/components/skills'
 import Testimonials from '@/components/testimonials'
@@ -15,6 +16,7 @@ export default function Home() {
       <Hero />
       <About />
       <Services />
+      <HowWeWork />
       <Portfolio />
       <Skills />
       <Testimonials />
