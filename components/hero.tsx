@@ -1,6 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
+import Image from 'next/image'
 import { ArrowRight, Award, Users, Briefcase } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 
@@ -31,9 +32,12 @@ export default function Hero() {
             <div className="flex justify-center mb-8">
               <div className="relative">
                 <div className="absolute inset-0 rounded-full bg-blue-200 blur-xl opacity-40" />
-                <img
+                <Image
                   src="/eric-headshot.png"
                   alt="Eric Fletcher, Senior Product Manager"
+                  width={192}
+                  height={192}
+                  priority
                   className="relative w-40 h-40 sm:w-48 sm:h-48 rounded-full object-cover border-4 border-white shadow-xl"
                 />
               </div>
