@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion'
 import { useInView } from 'react-intersection-observer'
+import Image from 'next/image'
 import { Target, Zap, Shield } from 'lucide-react'
 
 export default function About() {
@@ -59,6 +60,17 @@ export default function About() {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="space-y-6"
           >
+            <div className="relative">
+              <div className="absolute inset-0 rounded-2xl bg-blue-200 blur-xl opacity-40" />
+              <Image
+                src="/eric-headshot.png"
+                alt="Eric Fletcher, Senior Product Manager"
+                width={640}
+                height={640}
+                className="relative w-full max-w-sm mx-auto rounded-2xl object-cover border-4 border-white shadow-xl"
+              />
+            </div>
+
             <div className="bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow">
               <Target className="w-10 h-10 text-blue-700 mb-3" />
               <h4 className="text-xl font-bold text-gray-900 mb-2">Product Outcomes</h4>
