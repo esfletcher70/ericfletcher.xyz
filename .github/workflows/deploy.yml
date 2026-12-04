@@ -50,6 +50,7 @@ jobs:
           NEXTAUTH_URL: ${{ secrets.NEXTAUTH_URL }}
           OTTERLY_API_URL: ${{ secrets.OTTERLY_API_URL }}
           OTTERLY_API_KEY: ${{ secrets.OTTERLY_API_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
 
       - name: Deploy to Cloudflare Workers
         uses: cloudflare/wrangler-action@v3
@@ -63,7 +64,9 @@ jobs:
             DATABASE_URL
             NEXTAUTH_SECRET
             OTTERLY_API_KEY
+            RESEND_API_KEY
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           NEXTAUTH_SECRET: ${{ secrets.NEXTAUTH_SECRET }}
           OTTERLY_API_KEY: ${{ secrets.OTTERLY_API_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}

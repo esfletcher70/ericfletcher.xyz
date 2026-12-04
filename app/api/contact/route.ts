@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { prisma } from '@/lib/db'
 import { notifyOtterlyOfLead } from '@/lib/otterly'
+import { sendLeadNotification } from '@/lib/email'
 import { checkRateLimit, getClientIp } from '@/lib/rate-limit'
 import { withTimeout } from '@/lib/with-timeout'
 
@@ -49,6 +50,10 @@ export async function POST(request: NextRequest) {
     } catch (otterlyError) {
       console.error('Error syncing lead to Otterly:', otterlyError)
     }
+
+    // Send a notification email. Also best-effort — the submission is saved
+    // and synced, so an email failure never fails the user's request.
+    await sendLeadNotification({ name, email, message })
 
     return NextResponse.json(
       { success: true, message: 'Your message has been sent successfully!' },

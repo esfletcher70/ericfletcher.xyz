@@ -21,6 +21,8 @@
   },
   "vars": {
     "NEXTAUTH_URL": "https://ericfletcher.xyz",
-    "OTTERLY_API_URL": "https://otterly.work"
+    "OTTERLY_API_URL": "https://otterly.work",
+    "CONTACT_NOTIFICATION_EMAIL": "hello@ericfletcher.xyz",
+    "CONTACT_FROM_EMAIL": "Eric Fletcher <hello@ericfletcher.xyz>"
   }
 }
