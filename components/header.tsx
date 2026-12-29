@@ -44,7 +44,7 @@ export default function Header() {
         onClick={() => scrollToSection('#contact')}
         className="w-full bg-blue-800 text-white text-center text-xs sm:text-sm font-medium py-2.5 px-4 hover:bg-blue-900 transition-colors"
       >
-        Now booking fractional PM engagements for Q1 2027 — open for a few new
+        Now booking fractional PM engagements for Q1 2027, open for a few new
         clients. <span className="underline font-semibold">Book a 15-min intro →</span>
       </button>
 

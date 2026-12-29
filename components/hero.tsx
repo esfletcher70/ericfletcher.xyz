@@ -57,9 +57,9 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-xl sm:text-2xl text-gray-600 mb-8 max-w-3xl mx-auto"
           >
-            15+ years shipping digital products. I help small teams get clear on{' '}
+            15+ years shipping digital products. I help teams get clear on{' '}
             <span className="font-semibold text-blue-700">what to build</span>, prioritize
-            ruthlessly, and deliver it — without a full-time hire.
+            ruthlessly, and deliver it. All without a full-time hire.
           </motion.p>
 
           <motion.div
@@ -76,7 +76,6 @@ export default function Hero() {
                 {tag}
               </span>
             ))}
-            <span className="text-gray-500 flex items-center px-2">·</span>
             {['Consumer Tech', 'EV / Tech Hardware', 'Social-Impact Tech'].map((tag) => (
               <span
                 key={tag}

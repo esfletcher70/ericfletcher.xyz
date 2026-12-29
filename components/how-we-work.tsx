@@ -17,7 +17,7 @@ const steps = [
     step: '02',
     title: '2-Week Assessment',
     description:
-      'I dig into your product, backlog, team, and stakeholders — then come back with a clear read on what\u2019s working and what\u2019s blocking you.',
+      'I dig into your product, backlog, team, and stakeholders, then come back with a clear read on what\u2019s working and what\u2019s blocking you.',
   },
   {
     icon: Map,
@@ -31,7 +31,7 @@ const steps = [
     step: '04',
     title: 'Delivery Cadence',
     description:
-      'A steady rhythm of decisions, updates, and releases — adapting as priorities shift, until you don\u2019t need me anymore.',
+      'A steady rhythm of decisions, updates, and releases that adapt as priorities shift, until you don\u2019t need me anymore.',
   },
 ]
 
@@ -92,7 +92,7 @@ export default function HowWeWork() {
         >
           <h3 className="text-lg font-bold text-gray-900 mb-2">Typical engagement</h3>
           <p className="text-gray-600">
-            2–5 days per week, 4–12 weeks to start — then we scale up or down with your needs.
+            2–5 days per week, 4–12 weeks to start, then we scale up or down with your needs.
             You get product leadership without a full-time hire.
           </p>
         </motion.div>

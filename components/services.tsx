@@ -7,14 +7,38 @@ import {
   Compass,
   ListChecks,
   Users,
+  Workflow,
+  Users2,
 } from 'lucide-react'
 
 const services = [
   {
+    icon: Workflow,
+    title: 'Release Train Engineer (RTE)',
+    description:
+      'Fully run your Agile Release Train: PI planning, cross-team coordination, and program-level delivery, without a full-time hire.',
+    highlights: [
+      'PI planning and program cadence owned from day one',
+      'Multiple teams aligned to one roadmap and rhythm',
+      'Executive visibility into commitments and progress',
+    ],
+  },
+  {
+    icon: Users2,
+    title: 'Fractional Scrum Master',
+    description:
+      'Keep your team moving. Standups, sprints, and backlog flow managed so delivery accelerates and blockers clear fast.',
+    highlights: [
+      'Daily ceremonies run with purpose, not ceremony',
+      'Blockers removed and velocity improved',
+      'A team that self-manages better with each sprint',
+    ],
+  },
+  {
     icon: Briefcase,
     title: 'Fractional / Contract Product Management',
     description:
-      'Embedded product leadership for as long as you need it — full ownership of your roadmap and team without a full-time hire.',
+      'Embedded product leadership for as long as you need it, with full ownership of your roadmap and team and no full-time hire.',
     highlights: [
       'Product decisions owned from day one',
       'Ramps up faster than a full-time search',
@@ -118,7 +142,7 @@ export default function Services() {
         >
           <h3 className="text-lg font-bold text-gray-900 mb-2">How I work</h3>
           <p className="text-gray-600">
-            I deliver through Agile, Scrum, and SAFe practices — not as services in themselves,
+            I deliver through Agile, Scrum, and SAFe practices, not as services in themselves,
             but as the operating rhythm that keeps roadmaps, backlogs, and stakeholders moving in sync.
           </p>
         </motion.div>

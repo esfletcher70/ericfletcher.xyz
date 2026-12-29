@@ -86,7 +86,7 @@ export default function Contact() {
 
             <div className="space-y-4">
               <a
-                href="mailto:hello@ericfletcher.xyz?subject=15-minute%20intro"
+                href="mailto:info@ericfletcher.xyz?subject=15-minute%20intro"
                 className="flex items-center text-gray-700 hover:text-blue-700 transition-colors group"
               >
                 <div className="bg-blue-100 p-3 rounded-lg mr-4 group-hover:bg-blue-200 transition-colors">
@@ -94,7 +94,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="font-semibold">Email</p>
-                  <p className="text-sm">hello@ericfletcher.xyz</p>
+                  <p className="text-sm">info@ericfletcher.xyz</p>
                 </div>
               </a>
 

@@ -8,13 +8,13 @@ const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
   title: 'Eric Fletcher - Senior / Fractional Product Manager',
-  description: 'Eric Fletcher is a Senior Product Manager available for fractional and contract work — 15+ years shipping products in healthcare, fintech, and enterprise SaaS.',
+  description: 'Eric Fletcher is a Senior Product Manager for healthcare and enterprise SaaS, available for fractional and contract work. 15+ years shipping products that move the numbers.',
   keywords: ['Product Manager', 'Fractional Product Manager', 'Contract Product Manager', 'Product Strategy', 'Product Owner', 'Roadmap'],
   authors: [{ name: 'Eric Fletcher' }],
   metadataBase: new URL('https://ericfletcher.xyz'),
   openGraph: {
     title: 'Eric Fletcher - Senior / Fractional Product Manager',
-    description: 'Eric Fletcher is a Senior Product Manager available for fractional and contract work — 15+ years shipping products in healthcare, fintech, and enterprise SaaS.',
+    description: 'Eric Fletcher is a Senior Product Manager for healthcare and enterprise SaaS, available for fractional and contract work. 15+ years shipping products that move the numbers.',
     url: 'https://ericfletcher.xyz',
     siteName: 'Eric Fletcher Portfolio',
     images: [

@@ -35,10 +35,19 @@ const projects = [
   {
     title: 'E-commerce Order Management Platform',
     problem: 'Order management support tickets had climbed past 750 a month, signaling a broken user experience.',
-    role: 'Sole product owner — diagnosed root causes, redefined requirements, and drove fixes with engineering.',
+    role: 'Sole product owner: diagnosed root causes, redefined requirements, and drove fixes with engineering.',
     result: 'Support tickets cut from 750+ to under 250 in 6 months (a 67% reduction).',
     image: 'https://cdn.abacus.ai/images/4fd741a8-1872-4b62-8166-3239128d2cf0.jpg',
     tags: ['E-commerce', 'Product Ownership'],
+  },
+  {
+    title: 'SprintRetro.day, a live product I built and run',
+    problem: 'Teams waste retro time on friction: accounts, logins, per-board limits, and data lock-in.',
+    role: 'Founder and builder. Spec\u2019d, shipped, and run the product end-to-end.',
+    result: 'A realtime retro board teams use from a single link: no accounts, no seat limits, self-hosted data.',
+    image: '/sprintretro-card.png',
+    tags: ['Solo-Built Product', 'Agile Toolkit'],
+    link: 'https://sprintretro.day',
   },
 ]
 
@@ -121,6 +130,16 @@ export default function Portfolio() {
                         {tag}
                       </span>
                     ))}
+                    {project.link && (
+                      <a
+                        href={project.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-3 py-1 bg-blue-700 text-white text-sm font-medium rounded-full hover:bg-blue-800 transition-colors"
+                      >
+                        Visit site →
+                      </a>
+                    )}
                   </div>
                 </div>
               </div>
