@@ -35,9 +35,10 @@ const skillCategories = [
     icon: BarChart3,
     title: 'Domain Expertise',
     skills: [
+      'Enterprise Healthcare IT (health plans & health systems)',
       'Healthcare IT',
-      'Financial Services',
       'Enterprise SaaS',
+      'Financial Services',
       'Mobile & E-commerce',
     ],
   },

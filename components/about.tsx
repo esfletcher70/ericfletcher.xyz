@@ -39,7 +39,7 @@ export default function About() {
             </h3>
             <p className="text-lg text-gray-600 mb-6 leading-relaxed">
               15+ years leading product strategy and delivery across{' '}
-              <strong>healthcare, fintech, enterprise SaaS, and consumer tech</strong>. I get
+              <strong>healthcare, enterprise SaaS, and financial services</strong>. I get
               teams clear on what to build, then get it shipped.
             </p>
             <p className="text-lg text-gray-600 mb-6 leading-relaxed">
@@ -98,8 +98,8 @@ export default function About() {
               <Shield className="w-10 h-10 text-blue-700 mb-3" />
               <h4 className="text-xl font-bold text-gray-900 mb-2">Available January</h4>
               <p className="text-gray-600">
-                Open for fractional/contract PM work in SaaS, consumer tech, EV/tech
-                hardware, or social-impact tech.
+                Open for fractional/contract PM work across healthcare and enterprise
+                SaaS — plus consumer tech, EV/tech hardware, and social-impact tech.
               </p>
             </div>
           </motion.div>

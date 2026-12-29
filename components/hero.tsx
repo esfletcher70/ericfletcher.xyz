@@ -13,7 +13,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center justify-center pt-16 overflow-hidden"
+      className="relative min-h-screen flex items-center justify-center pt-28 overflow-hidden"
     >
       {/* Background Elements */}
       <div className="absolute inset-0 overflow-hidden">
@@ -43,8 +43,11 @@ export default function Hero() {
               </div>
             </div>
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-gray-900 mb-6">
-              Senior Product Manager
-              <span className="block text-blue-700 mt-2">Fractional & Contract PM</span>
+              Senior Product Manager for
+              <span className="block text-blue-700 mt-2">Healthcare &amp; Enterprise SaaS</span>
+              <span className="block text-2xl sm:text-3xl text-gray-500 font-medium mt-4">
+                Fractional &amp; Contract PM
+              </span>
             </h1>
           </motion.div>
 
