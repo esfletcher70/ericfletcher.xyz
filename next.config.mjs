@@ -7,7 +7,6 @@ const nextConfig = {
   poweredByHeader: false,
   compress: true,
   images: { unoptimized: true },
-  experimental: { agentUpgrade: 'security' },
   async headers() {
     return [
       {
